@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+venv/
+photoclean.sqlite
+photoclean.sqlite-wal
+photoclean.sqlite-shm
+*_report/
+.review_cache/
